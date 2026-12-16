@@ -2,7 +2,6 @@
 [core] 
 	editor = code --wait
     pager = delta
-    autocrlf = true
     fscache = true
     symlinks = false
 
@@ -69,11 +68,9 @@
 	cmd = code --wait --diff \"$LOCAL\" \"$REMOTE\"
 [diff "astextplain"]
         textconv = astextplain
-[http]
-        sslBackend = schannel
 [pull]
         rebase = false
-[credential]
-        helper = manager
 [credential "https://dev.azure.com"]
         useHttpPath = true
+[include]
+	path = ~/.gitconfig.local
