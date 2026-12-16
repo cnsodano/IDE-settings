@@ -7,9 +7,6 @@
     symlinks = false
 
 [user]
-# Please adapt and uncomment the following lines:
-	name = cnsodano
-	email = cnsodano@gmail.com
 
 [interactive]
     diffFilter = delta --color-only
