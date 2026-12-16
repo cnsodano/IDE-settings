@@ -2,6 +2,10 @@ set -o vi
 bind 'set show-mode-in-prompt on'
 bind 'set vi-ins-mode-string "(I) \1\e[6 q\2"'
 bind 'set vi-cmd-mode-string "(N) \1\e[2 q\2"'
+# Git variables
+out='@{u}...HEAD'
+inc='HEAD...@{u}'
+
 export PYTHONBREAKPOINT="pudb.set_trace"
 
 # ---- code-server in a Docker Sandbox ----
